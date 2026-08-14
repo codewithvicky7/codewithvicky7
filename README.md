@@ -1,13 +1,17 @@
-👋 Hi, I’m **Vicky Singh**
-💻 Also known as **@codewithvicky7**
+# 👋 Hi, I’m Vicky Singh
+
+### 💻 Also known as **@codewithvicky7**
 
 🚀 B.Sc. CSIT Student | Web Developer
 🧠 Exploring Cybersecurity, AI & Automation
 🌱 Learning • Building • Sharing
+
+
 ✨ Turning ideas into code, one project at a time.
 
+
 # 💫 About Me:
-# About Me<br><br>### Frontend Web Developer<br><br>💻 Focused on **HTML, CSS, JavaScript & React**<br><br>🎨 Love building **beautiful & user-friendly interfaces**<br><br>🚀 Exploring **modern web technologies**<br><br>🧠 Passionate about **learning, coding & creating**<br><br>🔐 Exploring **Cybersecurity & AI**<br><br>🌱 Always learning. Always building.<br>
+🚀 About Me<br><br>💻 **Frontend Web Developer**<br>💻 Focused on **HTML, CSS, JavaScript & React**<br>🎨 Love building **beautiful & user-friendly interfaces**<br>🚀 Exploring **modern web technologies**<br>🧠 Passionate about **learning, coding & creating**<br>🔐 Exploring **Cybersecurity & AI**<br>🌱 Always learning. Always building.<br><br><br><br><br><br>
 
 
 ## 🌐 Socials:
