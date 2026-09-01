@@ -11,7 +11,7 @@
 
 
 💫 About Me:
-# 🚀 About Me<br><br>💻 **Frontend Web Developer**<br>💻 Focused on **HTML, CSS, JavaScript & React**<br>🎨 Love building **beautiful & user-friendly interfaces**<br>🚀 Exploring **modern web technologies**<br>🧠 Passionate about **learning, coding & creating**<br>🔐 Exploring **Cybersecurity & AI**<br>🌱 Always learning. Always building.<br><br><br><br><br><br>
+# 🚀 About Me<br><br>💻 **AIM-Frontend Web Developer**<br>💻 Focused on **HTML, CSS, JavaScript & React**<br>🎨 Love building **beautiful & user-friendly interfaces**<br>🚀 Exploring **modern web technologies**<br>🧠 Passionate about **learning, coding & creating**<br>🔐 Exploring **Cybersecurity & AI**<br>🌱 Always learning. Always building.<br><br><br><br><br><br>
 
 
 ## 🌐 Socials:
